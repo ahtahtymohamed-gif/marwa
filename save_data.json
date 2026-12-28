@@ -1,0 +1,30 @@
+{
+  "coins": 10,
+  "petals": 0,
+  "ribbon_style": 0,
+  "unlocked_ribbons": [
+    0
+  ],
+  "companion_index": 0,
+  "collected_ids": [],
+  "visited_districts": [
+    "0,1",
+    "1,0",
+    "1,1",
+    "0,0"
+  ],
+  "last_fortune": "",
+  "mood": 100,
+  "has_progress": true,
+  "last_row": 0,
+  "last_col": 0,
+  "last_x": 521.1,
+  "last_y": 505.6,
+  "last_interior": null,
+  "sound_enabled": true,
+  "music_enabled": false,
+  "volume": 0.75,
+  "petals_enabled": true,
+  "lighting_index": 2,
+  "fullscreen": false
+}
